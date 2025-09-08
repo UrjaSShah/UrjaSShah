@@ -2,7 +2,7 @@
 
 🚀 **Physicist | Data Scientist | Researcher in Gravitational Waves**  
 
-I specialize in **real-time, high-throughput data analysis** and **statistical modeling** with applications in astrophysics and gravitational wave astronomy. Through my work with the [LIGO Scientific Collaboration](https://www.ligo.org/), I have contributed to the detection and analysis of gravitational waves in low latency, enabling rapid multi-messenger follow-up.
+I'm a Physics PhD Candidate at Georgia Institute of Technology. I specialize in **real-time, high-throughput data analysis** and **statistical modeling** with applications in astrophysics and gravitational wave astronomy. Through my work with the [LIGO Scientific Collaboration](https://www.ligo.org/), I have contributed to the detection and analysis of gravitational waves in low latency, enabling rapid multi-messenger follow-up.
 
 ---
 
